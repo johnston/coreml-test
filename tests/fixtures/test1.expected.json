@@ -1,0 +1,8 @@
+{
+  "at_frame_time_seconds" : 6,
+  "max_count" : 3,
+  "sample_fps" : 1,
+  "sampled_frames" : 15,
+  "source" : "test.mp4",
+  "video_duration_seconds" : 14.533333333333333
+}
